@@ -11,4 +11,4 @@ jobs:
     needs: verify
     permissions:
       contents: write
-    uses: AtaraxyDevelopers/reusable-release-workflows/.github/workflows/package-release.yml@v0.1.1
+    uses: AtaraxyDevelopers/reusable-release-workflows/.github/workflows/package-release.yml@v0.1.2
