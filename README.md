@@ -1,4 +1,4 @@
-<p><a href="https://ataraxydevelopers.com"><img src="docs/brand/ataraxy-developers-logo.png" alt="Ataraxy Developers — Turning Digital Visions Into Reality" width="520"></a></p>
+<p><a href="https://ataraxydevelopers.com"><img src="docs/brand/ataraxy-developers-logo.png" alt="Ataraxy Developers (SMC-PRIVATE) Limited — Turning Digital Visions Into Reality" width="520"></a></p>
 
 # Tested Backend Recipes
 
