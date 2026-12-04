@@ -6,7 +6,7 @@ permissions:
   contents: read
 jobs:
   verify:
-    uses: AtaraxyDevelopers/reusable-release-workflows/.github/workflows/node-ci.yml@v0.1.1
+    uses: AtaraxyDevelopers/reusable-release-workflows/.github/workflows/node-ci.yml@v0.1.2
   release:
     needs: verify
     permissions:
